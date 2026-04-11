@@ -48,6 +48,17 @@
 </head>
 <!-- body -->
 <body>
+<header class="header">
+  <div class="header__inner">
+
+    <div class="header__logo">
+      <img src="/assets/logo-2.jpg" alt="Town Lane Logo"  width="100" height="100">
+    </div>
+
+    <a href="#hero-form" class="header__cta">Sign Up</a>
+
+  </div>
+</header>
     <section class="hero">
         <div class="hero__bg" aria-hidden="true"></div>
         <div class="hero__content">
@@ -57,10 +68,11 @@
             <span>·</span>
             Founding Members Only
             </p>
-
             <div class="hero__rule-wrap">
             <span class="hero__rule"></span>
-            <h1 class="hero__logo">Town Lane</h1>
+            <h1 class="hero__logo">
+              <img src="assets/logo-1.jpg" alt="Town Lane" />
+            </h1>
             <span class="hero__rule"></span>
             </div>
 
@@ -72,7 +84,7 @@
             Join the waitlist. Receive your first issue free.<br>
             <em>"How to Structure Your Finances Before the Exit Closes."</em>
             </p>
-            <div class="hero__form">
+            <div class="hero__form" id="hero-form">
             <input class="hero__input" type="email" placeholder="Your email address" />
             <button class="hero__btn">Join the Waitlist</button>
             </div>
